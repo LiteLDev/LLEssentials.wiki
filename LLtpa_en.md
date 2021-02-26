@@ -1,6 +1,6 @@
 ## Tpa Home and Map
 ### Description
-FileName: `LLtpa.dll`  
+File Name: `LLtpa.dll`  
 LanguagePack: `landpack/tpa.json`  
 Config File: `config/tpa.json`  
 Database: `data/tpa`
