@@ -1,2 +1,2 @@
-[主页](Home_Chinese.md)  
-[Home](Home.md)
+## [主页](Home_Chinese)  
+## [Home](Home)
