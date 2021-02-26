@@ -1,4 +1,4 @@
-## TPA HOME 与WARP
+## Tpa Home与Warp
 ### 概述
 文件名:`LLtpa.dll`  
 语言包:`landpack/tpa.json`  
