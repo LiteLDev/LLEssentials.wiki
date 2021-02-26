@@ -5,12 +5,12 @@ LanguagePack: `landpack/tpa.json`
 Config File: `config/tpa.json`  
 Database: `data/tpa`
 
-### functions
+### Functions
 tpa: allow player teleport to another player  
 home: allow players set up own home  
 warp: allow OP set up global teleport point  
 
-### 指令
+### Commands
 `/tpa <to/here> <player>` send a teleport request to target player, parameter `to` means teleport to a player's position, parameter `here` means teleport player to your position  
 `/tpa gui` open GUI  
 `/tpa ac/de/cancel/toggle`  
