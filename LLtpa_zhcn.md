@@ -1,14 +1,14 @@
 ## Tpa Home与Warp
 ### 概述
-文件名:`LLtpa.dll`  
-语言包:`landpack/tpa.json`  
-配置文件:`config/tpa.json`  
-数据库:`data/tpa`
+文件名: `LLtpa.dll`  
+语言包: `landpack/tpa.json`  
+配置文件: `config/tpa.json`  
+数据库: `data/tpa`
 
 ### 功能
-tpa玩家间发送传送请求  
-home玩家设置家  
-warp:op设置公共传送点  
+tpa: 玩家间发送传送请求  
+home: 玩家设置家  
+warp: op设置公共传送点  
 
 ### 指令
 `/tpa <to/here> <player>` 向目标玩家发起传送请求，其中`to`为传送到目标玩家位置，`here`为将目标玩家传送到你的位置    
