@@ -4,6 +4,6 @@
 Thanks to [BedrockKit](https://github.com/Sysca11/BedrockKit) and [Sysca11](https://github.com/Sysca11)
 
 # Plugins documents(Translating)
-- [LLMoney](English/LLMoney)  
-- [LLHelper](English/LLHelper)  
-- [LLtpa](English/LLtpa)
+- [LLMoney](LLMoney_enus)  
+- [LLHelper](LLHelper_enus)  
+- [LLtpa](LLtpa_enus)

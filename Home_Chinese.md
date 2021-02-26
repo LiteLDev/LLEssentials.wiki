@@ -4,6 +4,6 @@
 感谢[BedrockKit](https://github.com/Sysca11/BedrockKit)项目及其原作者[Sysca11](https://github.com/Sysca11)
 
 # 插件文档
-- [LLMoney](Chinese/LLMoney)  
-- [LLHelper](Chinese/LLHelper)  
-- [LLtpa](Chinese/LLtpa)
+- [LLMoney](LLMoney_zhcn)  
+- [LLHelper](LLHelper_zhcn)  
+- [LLtpa](LLtpa_zhcn)
