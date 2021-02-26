@@ -8,7 +8,7 @@ Database(sqlite): `data/money.db`
 ### Functions
 economy plugin with turnover function, storage by sqlite, support multipe server sync
 
-### 指令
+### Commands
 `/money query/hist [player]`  
 `query` query own balance or others  
 `hist` query own turnover or others  
