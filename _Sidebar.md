@@ -1,2 +1,2 @@
-## [主页](Home_Chinese)  
-## [Home](Home)
+- [主页](Home_Chinese)  
+- [Home](Home)
