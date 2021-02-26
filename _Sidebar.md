@@ -1,2 +1,2 @@
-- [主页](Home_Chinese)  
+- [主页](Home_zhcn)  
 - [Home](Home)
