@@ -1,4 +1,4 @@
 # Plugins documents
-- [LLMoney](money.md)  
-- [LLHelper](LLHelper.md)  
-- [LLtpa](tpa.md)
+- [LLMoney](money)  
+- [LLHelper](LLHelper)  
+- [LLtpa](tpa)
