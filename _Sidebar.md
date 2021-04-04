@@ -1,2 +1,0 @@
-- [主页](Home_zhcn)  
-- [Home](Home)
